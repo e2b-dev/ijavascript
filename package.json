@@ -43,7 +43,7 @@
         "jmp": "1 || 2",
         "jsdoc": "3",
         "mocha": "3",
-        "uuid": "3"
+        "uuid": "14"
     },
     "engineStrict": true,
     "scripts": {
